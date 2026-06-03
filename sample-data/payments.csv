@@ -1,0 +1,8 @@
+reference;debtorName;creditorName;amount;currency;channel
+PAY-BATCH-0001;Umbrella Corp;Fournisseur X;1200.00;EUR;SEPA
+PAY-BATCH-0002;Umbrella Corp;Fournisseur Y;3400.50;EUR;SEPA
+PAY-BATCH-0003;Stark Industries;Partner US;15000.00;USD;SWIFT
+PAY-BATCH-0004;Wayne Enterprises;Boutique;89.99;EUR;CARD
+PAY-BATCH-0005;Wayne Enterprises;Mauvais Canal;100.00;EUR;CHEQUE
+PAY-BATCH-0006;Hooli;Fournisseur Z;-50.00;EUR;SEPA
+PAY-BATCH-0007;Pied Piper;Partner UK;750.25;GBP;SWIFT
